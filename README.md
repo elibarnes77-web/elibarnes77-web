@@ -1,6 +1,8 @@
 <div align="center">
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/banner-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/banner-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
   <img src="./assets/banner-light.svg" alt="Eli Barnes — independent developer and creator building Mika PC" width="100%">
