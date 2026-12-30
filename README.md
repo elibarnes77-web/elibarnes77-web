@@ -34,7 +34,7 @@ I design and ship local-first tools around **Mika PC**: private chat, on-device 
 <p><a href="https://github.com/elibarnes77-web/mika-live-translator"><strong>mika-live-translator</strong></a> · <em>Featured</em></p>
 <p>Live speech translator for Android, fully offline, speaks in Mika's voice</p>
 <p><sub>Language: Kotlin · ★ 0 stars · Updated Dec 30, 2026</sub></p>
-<p>Latest release: <a href="https://github.com/elibarnes77-web/mika-live-translator/releases/tag/v2.0.0">v2.0.0</a> · <a href="https://github.com/elibarnes77-web/mika-live-translator/releases/download/v2.0.0/LiveTranslator-2.0.apk">Download</a> · <a href="https://github.com/elibarnes77-web/mika-live-translator/releases/latest">Download latest APK</a></p>
+<p>Latest release: <a href="https://github.com/elibarnes77-web/mika-live-translator/releases/tag/v2.1.1">v2.1.1</a> · <a href="https://github.com/elibarnes77-web/mika-live-translator/releases/download/v2.1.1/LiveTranslator-2.1.1.apk">Download</a> · <a href="https://github.com/elibarnes77-web/mika-live-translator/releases/latest">Download latest APK</a></p>
 </td>
 </tr>
 <tr>
