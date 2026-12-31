@@ -45,6 +45,14 @@ I design and ship local-first tools around **Mika PC**: private chat, on-device 
 <p><a href="https://elibarnes77-web.github.io/mika-showcase/">Site</a></p>
 </td>
 </tr>
+<tr>
+<td valign="top">
+<p><a href="https://github.com/elibarnes77-web/goxlr-pro-x"><strong>goxlr-pro-x</strong></a></p>
+<p>No description provided.</p>
+<p><sub>Language: JavaScript · ★ 0 stars · Updated Dec 31, 2026</sub></p>
+<p>Latest release: <a href="https://github.com/elibarnes77-web/goxlr-pro-x/releases/tag/v1.0.5">v1.0.5</a> · <a href="https://github.com/elibarnes77-web/goxlr-pro-x/releases/download/v1.0.5/GoXLR-ProX-1.0.5-win-x64.zip">Download</a></p>
+</td>
+</tr>
 </table>
 <!-- PROJECTS:END -->
 
